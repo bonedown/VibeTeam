@@ -1,0 +1,5 @@
+{
+  "name": "Collaborative War Room",
+  "description": "A real-time collaborative war room for multi-user interaction and live status updates.",
+  "requestFramePermissions": []
+}
